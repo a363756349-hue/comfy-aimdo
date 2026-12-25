@@ -236,3 +236,5 @@ void aimdo_wddm_cleanup(void)
         g_dxcore_adapter = NULL;
     }
 }
+
+/* CI trigger: rebuild the PR #135 Windows VRAM budget fix. */
